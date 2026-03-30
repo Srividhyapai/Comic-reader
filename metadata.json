@@ -1,0 +1,5 @@
+{
+  "name": "IOS Comic Reader",
+  "description": "A high-performance, iOS-inspired comic reader for the web. Supports CBZ and PDF with a smooth reading engine, library management, and offline support.",
+  "requestFramePermissions": []
+}
